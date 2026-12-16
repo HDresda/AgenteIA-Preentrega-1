@@ -1,0 +1,13 @@
+{
+  "name": "tareas-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "tareas": "./bin/tareas.js"
+  },
+  "scripts": {
+    "start": "node bin/tareas.js",
+    "test": "node --test"
+  }
+}

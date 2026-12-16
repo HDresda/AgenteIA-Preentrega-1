@@ -1,0 +1,15 @@
+# Dependencias de Node.js
+node_modules/
+
+# Datos locales generados por la CLI
+tareas.json
+
+# Archivos temporales y registros
+*.tmp
+*.temp
+*.log
+*~
+
+# Archivos generados por Windows
+Thumbs.db
+Desktop.ini
